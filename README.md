@@ -2,6 +2,7 @@
 Til kurs
 Dette er min første endring i et repo
 Nå prøver jeg for andre gang
+Alt under her er installert av commando fra installasjo av nav-pilot:
 
 ## Installer nav-pilot med OpenCode
 
